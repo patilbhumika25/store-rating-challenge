@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+/backend/node_modules/
+/frontend/node_modules/
+
+# Production build outputs
+dist/
+/frontend/dist/
+build/
+
+# Local database files
+*.sqlite
+*.db
+database.sqlite
+
+# System and logs
+*.log
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

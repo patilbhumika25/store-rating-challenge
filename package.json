@@ -1,0 +1,12 @@
+{
+  "name": "coding-challenge-root",
+  "version": "1.0.0",
+  "description": "FullStack Store Rating Coding Challenge",
+  "scripts": {
+    "setup": "npm.cmd install && cd backend && npm.cmd install && cd ../frontend && npm.cmd install --legacy-peer-deps",
+    "dev": "concurrently \"npm.cmd run dev --prefix backend\" \"npm.cmd run dev --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
